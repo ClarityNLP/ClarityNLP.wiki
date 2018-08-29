@@ -11,4 +11,4 @@ WebEx: https://gtriconf.webex.com/join/charity.hilton
 ***
 
 ### Previous Cooking Sessions
-* 28 Aug 2018, [Recording](https://www.dropbox.com/s/c3f8mqnt8qr450p/082818_cooking.mov?dl=0) | [Jupyter Notebook](https://github.com/ClarityNLP/ClarityNLP/blob/master/nlp/notebooks/cooking/Cooking%20with%20ClarityNLP%20-%20082818.ipynb)
+* 28 Aug 2018, [Recording](https://youtu.be/UGxIwitLqw4) | [Jupyter Notebook](https://github.com/ClarityNLP/ClarityNLP/blob/master/nlp/notebooks/cooking/Cooking%20with%20ClarityNLP%20-%20082818.ipynb)
