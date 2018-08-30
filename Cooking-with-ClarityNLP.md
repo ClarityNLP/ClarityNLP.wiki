@@ -8,7 +8,16 @@ Each week we’ll take 1-2 examples and walk through them as a group. Send along
 Cooking with ClarityNLP Sessions occur every 2 weeks on Wednesdays at 11ET. 
 WebEx: https://gtriconf.webex.com/join/charity.hilton
 
+* 12 Sep 2018 - 
+* 26 Sep 2018 - 
+* 10 Oct 2018 - 
+* 24 Oct 2018 - 
+* 7 Nov 2018 - 
+* 21 Nov 2018 - 
+* 5 Dec 2018 - 
+* 19 Dec 2018 - 
+
 ***
 
 ### Previous Cooking Sessions
-* 28 Aug 2018, [Recording](https://youtu.be/UGxIwitLqw4) | [Jupyter Notebook](https://github.com/ClarityNLP/ClarityNLP/blob/master/nlp/notebooks/cooking/Cooking%20with%20ClarityNLP%20-%20082818.ipynb)
+* 28 Aug 2018 - Intro to Phenotyping with ClarityNLP,  [Recording](https://youtu.be/UGxIwitLqw4) | [Jupyter Notebook](https://github.com/ClarityNLP/ClarityNLP/blob/master/nlp/notebooks/cooking/Cooking%20with%20ClarityNLP%20-%20082818.ipynb)
