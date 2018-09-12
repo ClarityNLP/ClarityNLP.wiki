@@ -8,7 +8,7 @@ Each week we’ll take 1-2 examples and walk through them as a group. Send along
 Cooking with ClarityNLP Sessions occur every 2 weeks on Wednesdays at 11ET. 
 WebEx: https://gtriconf.webex.com/join/charity.hilton
 
-* 12 Sep 2018 - Basic NLPQL queries, data ingestion and report type mapping, [Jupyter Notebook](https://nbviewer.jupyter.org/github/ClarityNLP/ClarityNLP/blob/master/nlp/notebooks/cooking/Cooking%20with%20ClarityNLP%20-%20091218.ipynb)
+* 12 Sep 2018 - Basic NLPQL queries, data ingestion and report type mapping, [Recording](https://youtu.be/DY4RgoALM7w) | [Jupyter Notebook](https://nbviewer.jupyter.org/github/ClarityNLP/ClarityNLP/blob/master/nlp/notebooks/cooking/Cooking%20with%20ClarityNLP%20-%20091218.ipynb)
 * 26 Sep 2018 - 
 * 10 Oct 2018 - 
 * 24 Oct 2018 - 
