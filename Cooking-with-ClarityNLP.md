@@ -8,7 +8,7 @@ Each week we’ll take 1-2 examples and walk through them as a group. Send along
 Cooking with ClarityNLP Sessions occur every 2 weeks on Wednesdays at 11ET. 
 WebEx: https://gtriconf.webex.com/join/charity.hilton
 
-* 26 Sep 2018 - Exploratory Data Analysis with ClarityNLP
+* 26 Sep 2018 - Exploratory Data Analysis with ClarityNLP, [Jupyter Notebook](https://nbviewer.jupyter.org/github/ClarityNLP/ClarityNLP/blob/master/nlp/notebooks/cooking/Cooking_with_ClarityNLP_092618.ipynb)
 * 10 Oct 2018 - 
 * 24 Oct 2018 - 
 * 7 Nov 2018 - 
