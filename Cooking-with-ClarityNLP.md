@@ -19,5 +19,5 @@ WebEx: https://gtriconf.webex.com/join/charity.hilton
 ***
 
 ### Previous Cooking Sessions
-* 12 Sep 2018 - Basic NLPQL queries, data ingestion and report type mapping, [Recording](https://youtu.be/DY4RgoALM7w) | [Jupyter Notebook](https://nbviewer.jupyter.org/github/ClarityNLP/ClarityNLP/blob/master/nlp/notebooks/cooking/Cooking%20with%20ClarityNLP%20-%20091218.ipynb)
-* 28 Aug 2018 - Intro to Phenotyping with ClarityNLP, [Recording](https://youtu.be/UGxIwitLqw4) | [Jupyter Notebook](https://nbviewer.jupyter.org/github/ClarityNLP/ClarityNLP/blob/master/nlp/notebooks/cooking/Cooking%20with%20ClarityNLP%20-%20082818.ipynb)
+* 12 Sep 2018 - Basic NLPQL queries, data ingestion and report type mapping, [Recording](https://youtu.be/DY4RgoALM7w) | [Jupyter Notebook](https://nbviewer.jupyter.org/github/ClarityNLP/ClarityNLP/blob/master/nlp/notebooks/cooking/Cooking_with_ClarityNLP_082818.ipynb)
+* 28 Aug 2018 - Intro to Phenotyping with ClarityNLP, [Recording](https://youtu.be/UGxIwitLqw4) | [Jupyter Notebook](https://nbviewer.jupyter.org/github/ClarityNLP/ClarityNLP/blob/master/nlp/notebooks/cooking/Cooking_with_ClarityNLP_091218.ipynb)
