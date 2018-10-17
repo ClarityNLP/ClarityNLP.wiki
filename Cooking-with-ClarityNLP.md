@@ -9,7 +9,7 @@ Cooking with ClarityNLP Sessions occur every 2 weeks on Wednesdays at 11ET.
 WebEx: https://gtriconf.webex.com/join/charity.hilton
 
 * 24 Oct 2018 - 
-* 7 Nov 2018 - ClarityNLP Setup + Ingestion + Report Type Mappign
+* 7 Nov 2018 - ClarityNLP Setup + Ingestion + Report Type Mapping
 * 21 Nov 2018 - 
 * 5 Dec 2018 - 
 * 19 Dec 2018 - 
