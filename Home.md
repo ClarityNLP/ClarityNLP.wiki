@@ -1,8 +1,8 @@
-## Welcome to the ClarityNLP wiki!
+# Welcome to the ClarityNLP wiki!
 
-#### Documentation
+## Documentation
 [Available here](https://clarity-nlp.readthedocs.io/en/latest/#)
 
-#### Cooking with ClarityNLP
+## Cooking with ClarityNLP
 [Learning Sessions](https://github.com/ClarityNLP/ClarityNLP/wiki/Cooking-with-ClarityNLP)
 
