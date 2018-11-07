@@ -16,7 +16,7 @@ WebEx: https://gtriconf.webex.com/join/charity.hilton
 ***
 
 ### Previous Cooking Sessions
-* 7 Nov 2018 - Getting ClarityNLP Up and Running in Your Environment
+* 7 Nov 2018 - Getting ClarityNLP Up and Running in Your Environment, [Jupyter Notebook](https://github.com/ClarityNLP/ClarityNLP/blob/master/notebooks/cooking/Cooking_with_ClarityNLP_110718.ipynb)
 * 24 Oct 2018 - Custom API Integration, [Recording](https://youtu.be/H5johzKtc3M) | [Jupyter Notebook](https://github.com/ClarityNLP/ClarityNLP/blob/master/notebooks/cooking/Cooking_with_ClarityNLP_102418.ipynb)
 * 10 Oct 2018 - OHDSI and ClarityNLP, [Recording](https://youtu.be/vNsym9ENPXU) | [Jupyter Notebook](https://nbviewer.jupyter.org/github/ClarityNLP/ClarityNLP/blob/master/notebooks/cooking/Cooking_with_ClarityNLP_101018.ipynb)
 * 26 Sep 2018 - Exploratory Data Analysis with ClarityNLP, [Recording](https://youtu.be/AyT8LO9F6n4) | [Jupyter Notebook](https://nbviewer.jupyter.org/github/ClarityNLP/ClarityNLP/blob/master/notebooks/cooking/Cooking_with_ClarityNLP_092618.ipynb)
