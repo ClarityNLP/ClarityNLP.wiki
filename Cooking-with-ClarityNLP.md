@@ -9,13 +9,13 @@ Cooking with ClarityNLP Sessions occur every 2 weeks on Wednesdays at 11ET.
 WebEx: https://gtriconf.webex.com/join/charity.hilton
 
 
-* 21 Nov 2018 - Cancelled for Thanksgiving
-* 5 Dec 2018 - Advanced NLPQL Processing
+* 5 Dec 2018 - Advanced NLPQL Processing [Jupyter Notebook](https://github.com/ClarityNLP/ClarityNLP/blob/master/notebooks/cooking/Cooking_with_ClarityNLP_120518.ipynb)
 * 19 Dec 2018 - 
 
 ***
 
 ### Previous Cooking Sessions
+* 21 Nov 2018 - Cancelled for Thanksgiving
 * 7 Nov 2018 - Getting ClarityNLP Up and Running in Your Environment, [Recording](https://youtu.be/0KaLZAZ5RjY) | [Jupyter Notebook](https://github.com/ClarityNLP/ClarityNLP/blob/master/notebooks/cooking/Cooking_with_ClarityNLP_110718.ipynb)
 * 24 Oct 2018 - Custom API Integration, [Recording](https://youtu.be/H5johzKtc3M) | [Jupyter Notebook](https://github.com/ClarityNLP/ClarityNLP/blob/master/notebooks/cooking/Cooking_with_ClarityNLP_102418.ipynb)
 * 10 Oct 2018 - OHDSI and ClarityNLP, [Recording](https://youtu.be/vNsym9ENPXU) | [Jupyter Notebook](https://nbviewer.jupyter.org/github/ClarityNLP/ClarityNLP/blob/master/notebooks/cooking/Cooking_with_ClarityNLP_101018.ipynb)
